@@ -1,0 +1,79 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v4.0 module and reference data verified (MD5).
+v4.0b runner verified (MD5); fitterm_v41.py md5 cae2acfccb5cc0aaddc496c5fc1eb588.
+v4.1 runner verified (MD5 c27bb40759990883f5d2de2d53ae49c1).
+v4.1b runner verified (MD5 703a0e7d45e8271d48a32dd78b43206d).
+v4.2 runner verified (MD5 3ed6008542efd2cb03a7e395e9a1fdc3).
+[PASS] v4.2 runner MD5
+[PASS] v4.2 templates MD5
+[PASS] v4.2 results MD5
+[PASS] G0 seeds are v4.2 evaluation seeds
+[PASS] k grid
+[PASS] overlay values
+[PASS] evaluation seeds 1100-1199
+[PASS] calibration seeds 1200-1249
+[PASS] evaluation and calibration disjoint
+[PASS] registered seeds disjoint from earlier and pilot seeds
+[PASS] v4.2 seeds counted as earlier
+[PASS] bootstrap 200, seed 43201
+[PASS] bootstrap seed differs from v4.1b and v4.2
+[PASS] toy statistic unchanged
+[PASS] Jeffreys efficiency near
+[PASS] Jeffreys efficiency far with zero counts is positive
+[PASS] model keeps the uncut shape
+[PASS] model background positive everywhere
+[PASS] no floor in the model
+[PASS] M2 keeps the same category totals
+[PASS] M2 with zero cut counts equals the uncut shape
+[PASS] M2 positive everywhere
+[PASS] null keeps the total per bin
+[PASS] null makes s/b equal in both categories
+[PASS] null undefined for a zero signal bin
+[PASS] ul_model refuses non-positive background
+[PASS] G-test: identical shape gives p = 1
+[PASS] G-test: fewer than 20 counts gives None
+[PASS] G-test: strongly sculpted shape gives small p
+[PASS] G2 tolerance 0.05
+[PASS] G2 passes within tolerance
+[PASS] G2 fails outside tolerance
+[PASS] G2 fails on a missing value
+[PASS] eight predictions
+[PASS] bootstrap cells cover the bootstrap criteria
+[PASS] all core confirmed -> SUPPORTED
+[PASS] C1 refuted -> NOT SUPPORTED
+[PASS] C4 refuted -> PARTIAL
+[PASS] secondary refuted only -> SUPPORTED
+[PASS] core NOT EVALUABLE -> INDETERMINATE
+[PASS] G2 failure -> NOT EVALUATED
+[PASS] synthetic: every prediction confirmed
+[PASS] synthetic: upper bound = 1 refutes C1 (strict)
+[PASS] synthetic: missing G-test makes S3 NOT EVALUABLE
+[PASS] no gates -> NOT EVALUATED
+[PASS] baseline restored: all confirmed
+[PASS] S2 boundary: 0.82 vs 0.79 (|diff| = 0.03) -> REFUTED
+[PASS] S2 boundary: 0.79 vs 0.82 -> REFUTED
+[PASS] S2 just inside: 0.82 vs 0.7901 -> CONFIRMED
+[PASS] C3 boundary: R_cat(1.5,0) = 0.95 -> REFUTED
+[PASS] C3 boundary: R_cat(1.5,100) = 1.05 -> REFUTED
+[PASS] C3 just inside: R_cat(1.5,100) = 1.0499 -> CONFIRMED
+[PASS] C1 boundary: R_hi95(0.25,100) = 1 -> REFUTED
+[PASS] C2 tie: R(0.25,100) = R(1,100) -> REFUTED
+[PASS] C2 tie: R(1,100) = R(1.5,100) -> REFUTED
+[PASS] C4 boundary: R_hi95(1,100) = 1 -> REFUTED
+[PASS] S1 boundary: R_hi95(1,0) = 1 -> CONFIRMED (>=)
+[PASS] S1 just below: R_hi95(1,0) = 0.9999 -> REFUTED
+[PASS] S3 boundary: p = 0.01 -> CONFIRMED (>=)
+[PASS] S3 just below: p = 0.0099 -> REFUTED
+[PASS] D1 boundary: R_released = 1 -> REFUTED
+[PASS] G2 boundary: R_null = 1.05 -> fail
+[PASS] G2 boundary: R_null = 0.95 -> fail
+[PASS] G2 just inside: R_null = 1.0499 -> pass
+[PASS] G2 missing value -> fail
+
+65/65 passed

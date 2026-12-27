@@ -1,0 +1,9 @@
+ID,Tier,Description,Criterion,Value,Status
+C1,Core (primary),At the toy resolution the overlay gain exceeds the floor artefact,"D = R_null - R_cat recomputed in each bootstrap replicate: 95% lower bound of D(1.0, x = 100) > 0","[0.9215056376, 0.9367389592, 0.0057164618]",CONFIRMED
+C2,Core,Finer resolution strengthens the overlay gain,"R_cat(0.25, 100) < R_cat(0.5, 100) < R_cat(1.0, 100)","[0.7486832462, 0.8130667617, 0.9215056376]",CONFIRMED
+C3,Core,Beyond the degeneracy point the categories lose their separating power,"signal near fraction at k = 4.0 (x = 0) > 0.90 and R_cat(4.0, 100) >= R_null(4.0, 100) - 0.02","[0.941595038, 0.9352122399, 0.9352122399]",CONFIRMED
+C4,Core,The k = 1 overlay cell replicates v4.1b on independent seeds,"|R_cat(1.0, 100) - 0.8188| < 0.10","[0.9215056376, 0.8188]",REFUTED
+S1,Secondary,Finer resolution strengthens the gain without overlay,"R_cat(0.25, 0) < R_cat(1.0, 0)","[0.7055925058, 0.9542518544]",CONFIRMED
+S2,Secondary,Without overlay the k = 1 gain is not resolved from the floor artefact,"D recomputed in each bootstrap replicate: 95% lower bound of D(1.0, x = 0) <= 0","[0.9542518544, 0.9272325367, -0.0384529213]",CONFIRMED
+D1,Diagnostic,Releasing the full-tag cut weakens the joint limit at every k (x = 100),UL_joint(released)/UL_joint(cut) > 1 for all k at x = 100,"[1.4040775698, 1.8230900677, 2.1236516578, 2.3664869942, 3.2449731676, 2.9033873315, 3.6130461273]",CONFIRMED
+OVERALL,,Overall verdict,,,PARTIAL

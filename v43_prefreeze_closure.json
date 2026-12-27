@@ -1,0 +1,23 @@
+{
+ "g0": {
+  "passed": true,
+  "n_values": 672,
+  "n_mismatches": 0,
+  "seeds": [
+   900,
+   901,
+   902
+  ],
+  "ks": [
+   0.25,
+   1.0
+  ]
+ },
+ "runtime_s": 7.5,
+ "environment": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39"
+ }
+}
